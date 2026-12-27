@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipPilot: short clips from your own videos</title>
+<meta name="description" content="ClipPilot is a self-hosted tool that turns a creator's own long videos into captioned vertical clips and publishes the ones they approve to their own YouTube, TikTok and Instagram accounts.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <a class="name" href="./">ClipPilot</a>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h1>Short clips from your own videos, posted only when you say so</h1>
+  <p class="lede">ClipPilot is a self-hosted tool. It runs on its owner's own computer, turns the owner's long videos into
+    captioned vertical clips, and publishes the clips the owner approves to the owner's own YouTube, TikTok and
+    Instagram accounts through each platform's official API.</p>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li><strong>Add your own footage.</strong> Upload a video file you own, or paste a link to it in Dropbox or Google
+        Drive. ClipPilot never downloads videos from YouTube, TikTok, Instagram or any other video platform.</li>
+      <li><strong>ClipPilot edits it.</strong> It transcribes the video, picks 3 to 5 strong moments, and renders each
+        one as a 9:16 clip with captions, trimmed pauses and even loudness. It also drafts a title and caption.</li>
+      <li><strong>You approve each post.</strong> Nothing is published until the owner reviews the clip and its text and
+        presses Publish. The owner sets each post's visibility, the "made for kids" setting and any disclosures.</li>
+      <li><strong>ClipPilot publishes it.</strong> Approved clips are uploaded at scheduled times with the platform's
+        official API (for YouTube, the YouTube Data API), within a daily limit, and never twice.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Built to be safe</h2>
+    <ul>
+      <li>Only official APIs, with the smallest permission each one offers. For YouTube that is "upload videos" only.</li>
+      <li>Access tokens are stored encrypted on the owner's computer and never shared.</li>
+      <li>A rights check blocks any video the owner hasn't confirmed they own or have permission to use.</li>
+      <li>An audit log records every approval and upload, and a kill switch pauses everything.</li>
+      <li>Disconnecting an account deletes its tokens and revokes ClipPilot's access.</li>
+    </ul>
+  </div>
+
+  <h2>Who runs it</h2>
+  <p>ClipPilot is operated by the owner of the Clipz channels (YouTube @Clipz1980, TikTok and Instagram @clipz_1980)
+    for publishing their own content. It is not a hosted service and has no other users.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:arransaibot@gmail.com">arransaibot@gmail.com</a></p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <span class="muted">ClipPilot uses YouTube API Services.</span>
+</footer>
+</body>
+</html>
